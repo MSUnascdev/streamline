@@ -40,12 +40,4 @@ class LoginViewModel extends ChangeNotifier {
       notifyListeners();
     }
   }
-
-  void clear() {
-    email = '';
-    password = '';
-    error = null;
-    loading = false;
-    notifyListeners();
-  }
 }

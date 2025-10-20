@@ -102,7 +102,6 @@ class _LoginPageState extends State<LoginPage> {
                       labelText: 'Email',
                       prefixIcon: Icon(Icons.email),
                     ),
-                    // onChanged: viewModel.setEmail,
                     onSubmitted: (_) =>
                         FocusScope.of(context).requestFocus(_passwordFocus),
                   ),
@@ -117,7 +116,6 @@ class _LoginPageState extends State<LoginPage> {
                       labelText: 'Password',
                       prefixIcon: Icon(Icons.lock),
                     ),
-                    // onChanged: viewModel.setPassword,
                     onSubmitted: (_) {
                       /*if (viewModel.canSubmit) */_submit();
                     },
@@ -144,23 +142,7 @@ class _LoginPageState extends State<LoginPage> {
                             ),
                           )
                         : const Text('Sign in'),
-                  ),
-                  const SizedBox(height: 8),
-                  TextButton(
-                    onPressed: viewModel.loading
-                        ? null
-                        : () {
-                            viewModel.clear();
-                          },
-                    child: const Text('Clear'),
-                  ),
-                  const SizedBox(height: 24),
-                  Center(
-                    child: Text(
-                      'Hint: use password "password123" for successful login',
-                      style: Theme.of(context).textTheme.bodySmall,
-                    ),
-                  ),
+                  )
                 ],
               );
             },
